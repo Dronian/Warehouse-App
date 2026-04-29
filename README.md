@@ -29,7 +29,7 @@
 
 ### Установка и запуск
 ```bash
-git clone https://github.com/dronian/WarehouseApp.git
+git clone https://github.com/Dronian/Warehouse-App.git
 
 cd WarehouseApp
 
