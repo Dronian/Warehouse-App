@@ -1,0 +1,10 @@
+{
+  "dotnet.defaultSolution": "Warehouse.sln",
+  "omnisharp.useModernNet": true,
+  "omnisharp.sdkPath": "/usr/local/share/dotnet",
+  "csharp.debug.console": "internalConsole",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "path.intellisense.showExtensionNames": true
+}

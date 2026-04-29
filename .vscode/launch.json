@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Запуск приложения (macOS)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/Warehouse.Presentation/bin/Debug/net8.0/Warehouse.Presentation",
+      "args": [],
+      "cwd": "${workspaceFolder}/src/Warehouse.Presentation",
+      "console": "internalConsole",
+      "stopAtEntry": false,
+      "env": {
+        "DOTNET_SYSTEM_GLOBALIZATION_INVARIANT": "false"
+      }
+    },
+    {
+      "name": "Запуск тестов (macOS)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/tests/Warehouse.Tests/bin/Debug/net8.0/Warehouse.Tests.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "console": "internalConsole"
+    }
+  ]
+}
